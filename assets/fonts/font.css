@@ -1,0 +1,23 @@
+/* Open Sans Regular (400) */
+@font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400;
+    src: url('open-sans-v44-latin-regular.woff2') format('woff2');
+}
+
+/* Open Sans SemiBold (600) */
+@font-face {
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 600;
+    src: url('open-sans-v44-latin-600.woff2') format('woff2');
+}
+
+/* Playball Regular */
+@font-face {
+    font-family: 'Playball';
+    font-style: normal;
+    font-weight: 400;
+    src: url('playball-v22-latin-regular.woff2') format('woff2');
+}
